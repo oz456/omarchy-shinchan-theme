@@ -1,42 +1,42 @@
-# 🍙 Omarchy Shinchan Theme
+# Omarchy Shinchan Theme
 
-> *"Ora, Shinnosuke! - Ora wa ninkimono!"*
-
-A bold, high-contrast dark theme for [Omarchy Linux](https://omarchy.org/) inspired by the irreverent, sarcastic spirit of Crayon Shin-chan. Zero unnecessary visual noise, a deep warm obsidian backdrop, and punchy semantic accents that make your terminal pop.
+A colourless, warm-paper theme for [Omarchy](https://omarchy.org/), in the spirit of Mechanoonna. Sand and bone on near-black, with a single muted brick red for errors and diffs.
 
 ![Preview](preview.png)
 
----
+## Palette
 
-## What's Included(FS)
+| Role | Colour |
+| --- | --- |
+| Background | `#131110` |
+| Foreground | `#ddd6cb` |
+| Accent / active border | `#c9bfae` |
+| Selection | `#2b2723` |
+| Muted | `#665f55` |
+| Red (errors) | `#a65f55` |
 
-```text
-shinchan/
-├── backgrounds/         # High-resolution curated wallpapers
-│   ├── 0-cosmic-night.jpg  (Main: Sarcastic Shinchan with clean amber gradient)
-│   ├── 1-night-dog.jpg
-│   ├── 2-afternoon.jpg
-│   ├── 3-minimal.jpg
-│   └── 4-world.jpg
-├── colors.toml          # Master color palette
-├── hyprland.lua         # Window animations & border rules
-├── btop.theme           # System monitor skin
-├── chromium.theme       # Browser integration
-└── preview.png          # 2560x1440 HiDPI desktop showcase
-```
+Everything else (terminal, btop, Neovim, borders) is generated from `colors.toml`.
 
----
+## Wallpapers
 
-## Installation
+Three wallpapers in `backgrounds/`. `0-cosmic-night.jpg` is original art and the dark default, and it matches the palette best.
 
-Install directly with the Omarchy CLI:
+## Install
 
 ```bash
 omarchy theme install https://github.com/oz456/omarchy-shinchan-theme
 omarchy theme set shinchan
 ```
 
----
+## Files
+
+```text
+colors.toml      # the whole palette
+chromium.theme   # browser tint
+icons.theme      # icon set
+backgrounds/
+preview.png
+```
 
 ## License
 
